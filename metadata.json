@@ -1,0 +1,6 @@
+{
+  "name": "Kurdish Subtitle Studio",
+  "description": "AI-powered Kurdish (Sorani & Badini) video translation and live subtitle styling studio with SRT and WebM export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
